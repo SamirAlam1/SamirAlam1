@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 Building AgriVision AI<br>👯 Open to full-stack and open-source collaborations<br>🤝 Exploring backend architecture and system design<br>🌱 Learning Java, Spring Boot & DSA<br>💬 MERN Stack, React, Node.js & MongoDB<br>⚡ Learn → Build → Break → Fix → Repeat
+🔭 Building Scalable Systems<br>👯 Open to full-stack and open-source collaborations<br>🤝 Exploring backend architecture and system design<br>🌱 Learning Java, Spring Boot & DSA<br>💬 MERN Stack, React, Node.js & MongoDB<br>⚡ Learn → Build → Break → Fix → Repeat
 
 
 ## 🌐 Socials:
